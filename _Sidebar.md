@@ -5,7 +5,7 @@
 --------------
 #### Historias de usuario
 * Historias de usuario Christian
-* Historias de usuario Patrick
+* [Historias de usuario Patrick](Historias-de-usuario-Patrick)
 * Listado de historias de usuario
 --------------
 #### Diseño
